@@ -1,0 +1,125 @@
+ {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #f4f6f9;
+    color: #333333;
+    line-height: 1.6;
+}
+.cabecalho {
+    background-color: #ff00a2;
+    color: #ffffff;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.logo h1 {
+    font-size: 24px;
+    color: #ffffff;
+}
+.menu a {
+    color: #ffffff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+.menu a:hover {
+    color: #38bdf8;
+    text-decoration: underline;
+}
+.banner {
+    background-color: #ffffff;
+    padding: 60px 40px;
+    border-bottom: 1px solid #e2e8f0;
+}
+.subtitulo {
+    font-size: 13px;
+    font-weight: bold;
+    color: #ff00a2;
+    letter-spacing: 1px;
+}
+.banner h2 {
+    font-size: 32px;
+    margin: 12px 0;
+    color: #0f172a;
+}
+.banner h2 strong {
+    color: #ff00a2;
+}
+.banner p {
+    font-size: 17px;
+    max-width: 700px;
+    color: #475569;
+    margin-bottom: 25px;
+}
+.botoes-banner a {
+    display: inline-block;
+    padding: 12px 24px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 12px;
+}
+.btn-primario {
+    background-color: #16a34a;
+    color: #ffffff;
+}
+.btn-primario:hover {
+    background-color: #15803d;
+}
+.btn-secundario {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+.btn-secundario:hover {
+    background-color: #cbd5e1;
+}
+.modulos {
+    padding: 40px;
+}
+.modulos h3 {
+    font-size: 22px;
+    margin-bottom: 20px;
+    color: #0f172a;
+}
+.cards-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: #ffffff;
+    padding: 22px;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    flex: 1 1 250px;
+}
+.card h4 {
+    color: #ff00a2;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.card p {
+    font-size: 14px;
+    color: #ff00a2;
+}
+.rodape {
+    background-color: #ff00a2;
+    color: #ffffff;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+.rodape p {
+    margin-bottom: 5px;
+}
